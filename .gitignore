@@ -1,0 +1,24 @@
+# Binaries
+bin/
+*.exe
+*.out
+
+# Test cache
+.testcache/
+
+# Benchmark artifacts (keep results/, ignore raw profiles)
+bench/*.prof
+bench/*.test
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
